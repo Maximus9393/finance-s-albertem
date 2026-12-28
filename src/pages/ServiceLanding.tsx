@@ -49,7 +49,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
     provider: {
       "@type": "FinancialService",
       name: "4fin Better Together a.s. – Albert Gurdžjan",
-      telephone: "+420774278005",
+      telephone: "+420728271275",
       email: "albert.gurdzjan@4fin.cz",
       address: {
         "@type": "PostalAddress",
@@ -135,8 +135,8 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
                   Nezávazná konzultace zdarma
                 </Button>
                 <Button variant="outline" size="lg" asChild className="w-full sm:w-auto">
-                  <a href="tel:+420774278005">
-                    <Phone className="w-4 h-4 mr-2" /> +420 774 278 005
+                  <a href="tel:+420728271275">
+                    <Phone className="w-4 h-4 mr-2" /> +420 728 271 275
                   </a>
                 </Button>
               </div>
