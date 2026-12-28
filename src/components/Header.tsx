@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { LogIn } from "lucide-react";
 import logo4fin from "@/assets/4fin-logo.png";
 const serviceLinks = [
@@ -16,6 +16,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -36,7 +37,7 @@ const Header = () => {
       }
     } else {
       // Pokud jsme na jiné stránce, přejdeme na hlavní stránku s hashem
-      window.location.href = `/#${sectionId}`;
+      navigate(`/#${sectionId}`);
     }
     setIsMenuOpen(false);
   };
@@ -47,13 +48,13 @@ const Header = () => {
             <img src={logo4fin} alt="Logo společnosti 4fin Better Together – finanční poradenství" className={`transition-all duration-300 ${isScrolled ? 'w-[60px] h-[28px] md:w-[85px] md:h-[40px]' : 'w-[75px] h-[35px] md:w-[113px] md:h-[53px]'}`} decoding="async" loading="eager" width="113" height="53" sizes="(max-width: 768px) 75px, 113px" style={{
             objectFit: 'contain'
           }} />
-            <div className={`font-bold text-primary transition-all duration-300 ${isScrolled ? 'text-sm md:text-lg' : 'text-base md:text-xl'}`}>
+            <div className={`font-bold text-primary whitespace-nowrap transition-all duration-300 ${isScrolled ? 'text-sm md:text-lg' : 'text-base md:text-xl'}`}>
               Finance s Albertem
             </div>
           </Link>
           
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center space-x-4 xl:space-x-8 whitespace-nowrap">
             <button onClick={() => scrollToSection('about')} className="text-foreground hover:text-primary transition-colors duration-300">O mně</button>
             <div className="relative group">
               <button onClick={() => scrollToSection('services')} className="text-foreground hover:text-primary transition-colors duration-300" aria-haspopup="true">
@@ -87,7 +88,7 @@ const Header = () => {
           </nav>
 
 
-          <div className="hidden md:flex items-center space-x-3">
+          <div className="hidden lg:flex items-center space-x-3">
             <Button variant="cta" onClick={() => scrollToSection('contact')} className="animate-scale-in">
               Nezávazná konzultace
             </Button>
@@ -98,9 +99,10 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button 
-            className="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg bg-primary/10 active:bg-primary/20 transition-colors" 
+            className="lg:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg bg-primary/10 active:bg-primary/20 transition-colors" 
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Menu"
+            aria-expanded={isMenuOpen}
           >
             <span className={`w-5 h-0.5 bg-foreground transition-all duration-300 ${isMenuOpen ? 'rotate-45 translate-y-1.5' : ''}`}></span>
             <span className={`w-5 h-0.5 bg-foreground transition-all duration-300 my-1 ${isMenuOpen ? 'opacity-0' : ''}`}></span>
@@ -109,7 +111,7 @@ const Header = () => {
         </div>
 
         {/* Mobile Menu */}
-        {isMenuOpen && <nav className="md:hidden mt-3 py-4 border-t border-border animate-fade-in max-h-[70vh] overflow-y-auto">
+        {isMenuOpen && <nav className="lg:hidden mt-3 py-4 border-t border-border animate-fade-in max-h-[70vh] overflow-y-auto">
             <div className="flex flex-col space-y-1">
               <button onClick={() => scrollToSection('about')} className="text-left text-foreground hover:text-primary hover:bg-primary/5 transition-colors duration-300 py-3 px-4 rounded-lg text-lg">
                 O mně
@@ -119,7 +121,7 @@ const Header = () => {
               </button>
               <div className="flex flex-col border-l border-border/60 ml-6 pl-2">
                 {serviceLinks.map((item) => (
-                  <Link key={item.to} to={item.to} onClick={() => setIsMenuOpen(false)} className="text-left text-muted-foreground hover:text-primary hover:bg-primary/5 transition-colors duration-300 py-2 px-3 rounded-lg text-base">
+                  <Link key={item.to} to={item.to} onClick={() => setIsMenuOpen(false)} className="text-left text-soft-foreground hover:text-primary hover:bg-primary/5 transition-colors duration-300 py-2 px-3 rounded-lg text-base">
                     {item.label}
                   </Link>
                 ))}

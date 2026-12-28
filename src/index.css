@@ -29,6 +29,9 @@ All colors MUST be HSL.
     --muted: 330 80% 45%;
     --muted-foreground: 0 0% 98%;
 
+    /* Secondary text placed directly on the page background */
+    --soft-foreground: 4 4% 22%;
+
     --accent: 0 0% 92%;
     --accent-foreground: 4 3% 28%;
 
@@ -82,6 +85,8 @@ All colors MUST be HSL.
     --muted: 330 80% 45%;
     --muted-foreground: 0 0% 98%;
 
+    --soft-foreground: 0 0% 92%;
+
     --accent: 60 9% 81%;
     --accent-foreground: 4 3% 28%;
 
@@ -122,6 +127,8 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
     font-family: 'Bill Corporate Narrow', system-ui, sans-serif;
+    /* The default digit 1 looks like a capital I; the tabular one does not */
+    font-variant-numeric: tabular-nums;
     background-image: url('/pozadi-bezova.jpg');
     background-size: cover;
     background-position: center;
@@ -136,6 +143,11 @@ All colors MUST be HSL.
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Bill Corporate Narrow', system-ui, sans-serif;
     font-weight: 700;
+  }
+
+  /* Keep section headings clear of the fixed header when jumping to them */
+  section[id] {
+    scroll-margin-top: 1.5rem;
   }
 
   /* Flip card styles */

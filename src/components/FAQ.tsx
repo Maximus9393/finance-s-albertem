@@ -73,9 +73,9 @@ const faqs = [
       "Na zprávy a hovory odpovídám do 24 hodin. U akutních věcí (hypotéka, konec fixace) reaguji co nejrychleji.",
   },
   {
-    question: "Působíte přímo v Liberci?",
+    question: "Působíte jen v Liberci?",
     answer:
-      "Ano. Sídlím v Liberci (Chrastavská 231/32A) a pracuji také s klienty z okolí – Jablonec nad Nisou, Chrastava, Frýdlant a celý Liberecký kraj.",
+      "Ne. Sídlím v Liberci (Chrastavská 231/32A), ale pracuji s klienty po celé ČR. Sejít se můžeme osobně v Liberci a okolí, nebo online odkudkoli.",
   },
 ];
 
@@ -103,10 +103,10 @@ const FAQ = memo(() => {
 
       <div className="container mx-auto px-4">
         <div className="text-center mb-10 md:mb-16 animate-fade-in">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4 md:mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4 md:mb-6">
             Často kladené <span className="text-primary">otázky</span>
           </h2>
-          <p className="text-base md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed px-2">
+          <p className="text-base md:text-xl text-soft-foreground max-w-3xl mx-auto leading-relaxed px-2">
             Nejčastější dotazy, které od klientů dostávám – stručně a srozumitelně.
           </p>
         </div>
@@ -119,7 +119,7 @@ const FAQ = memo(() => {
                   <AccordionTrigger className="text-left text-sm md:text-base font-semibold py-5 text-white">
                     {item.question}
                   </AccordionTrigger>
-                  <AccordionContent className="text-sm md:text-base text-white/80 leading-relaxed">
+                  <AccordionContent className="text-sm md:text-base text-white/90 leading-relaxed">
                     {item.answer}
                   </AccordionContent>
                 </AccordionItem>

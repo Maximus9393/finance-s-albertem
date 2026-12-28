@@ -1,4 +1,5 @@
-import { lazy, Suspense, memo } from "react";
+import { lazy, Suspense, memo, useEffect } from "react";
+import { useLocation, useNavigationType } from "react-router-dom";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -49,6 +50,30 @@ const LoadingSpinner = memo(() => (
 LoadingSpinner.displayName = 'LoadingSpinner';
 
 const Index = () => {
+  const { hash, key } = useLocation();
+  const navigationType = useNavigationType();
+
+  // Sections load lazily, so wait for the target to exist before scrolling to it
+  useEffect(() => {
+    if (!hash) {
+      if (navigationType !== "POP") window.scrollTo(0, 0);
+      return;
+    }
+    const id = hash.slice(1);
+    const scrollToTarget = () => {
+      const target = document.getElementById(id);
+      target?.scrollIntoView({ behavior: "smooth" });
+      return Boolean(target);
+    };
+    if (scrollToTarget()) return;
+
+    const observer = new MutationObserver(() => {
+      if (scrollToTarget()) observer.disconnect();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+    return () => observer.disconnect();
+  }, [hash, key, navigationType]);
+
   return (
     <>
       {/* Structured Data */}

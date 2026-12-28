@@ -1,5 +1,9 @@
 # Roadmap
 
 - [x] Sjednotit telefon na +420 728 271 275 na celém webu
-- [ ] Sjednotit adresu (čeká na potvrzení: Chrastavská 231/32A)
-- [ ] Opravit čitelnost, odkazy, tlačítka a chyby v textech z auditu (čeká na souhlas)
+- [ ] Sjednotit adresu na Chrastavská 231/32A
+- [ ] Čitelnost textů, patička, nápovědy ve formuláři
+- [ ] Odkazy na sekce z podstránek a patičky, Cookies, Zjistit více
+- [ ] Menu na tabletu
+- [ ] Písmo: číslice 1, malé texty na mobilu
+- [ ] Chyby v textech, česká stránka 404, volby formuláře

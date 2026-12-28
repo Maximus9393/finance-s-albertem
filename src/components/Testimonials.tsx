@@ -7,14 +7,14 @@ const testimonials = [
     name: "Hana Svobodová",
     role: "Učitelka v důchodu",
     content:
-      "Jsem už řadu let klientkou pana Alberta Gurdžjana. Bez jeho odborné péče bych si v dnešním finančním světě nevěděla rady. Vždy mi dobře poradil, vše mi trpělivě vysvětlil. Cením si i jeho lidských kvalit. Je to milý, slušný, snaživý a informovaný člověk, který svou práci vykonává s láskou a plným nasazením. Děkuji, Hana Svobodová..",
+      "Jsem už řadu let klientkou pana Alberta Gurdžjana. Bez jeho odborné péče bych si v dnešním finančním světě nevěděla rady. Vždy mi dobře poradil, vše mi trpělivě vysvětlil. Cením si i jeho lidských kvalit. Je to milý, slušný, snaživý a informovaný člověk, který svou práci vykonává s láskou a plným nasazením. Děkuji, Hana Svobodová.",
     rating: 5,
   },
   {
     name: "Veronika Kellerová",
     role: "Na mateřské dovolené",
     content:
-      "Se službami společnosti 4Fin jsme velmi spokojení. Náš finanční poradce - pan Albert Gurdžian, je profík. Je vidět, že své práci rozumí, je férový, vždy na příjmu a k dispozici, vždy nám se vším pomůže, poradí. Děkujeme !",
+      "Se službami společnosti 4Fin jsme velmi spokojení. Náš finanční poradce - pan Albert Gurdžjan, je profík. Je vidět, že své práci rozumí, je férový, vždy na příjmu a k dispozici, vždy nám se vším pomůže, poradí. Děkujeme!",
     rating: 5,
   },
   {
@@ -31,10 +31,10 @@ const Testimonials = memo(() => {
     <section id="testimonials" className="py-12 md:py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10 md:mb-16 animate-fade-in">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4 md:mb-6">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4 md:mb-6">
             Co říkají moji <span className="text-primary">klienti</span>
           </h2>
-          <p className="text-base md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed px-2">
+          <p className="text-base md:text-xl text-soft-foreground max-w-3xl mx-auto leading-relaxed px-2">
             Důvěra mých klientů je pro mě nejcennější odměnou. Přečtěte si jejich zkušenosti s mými službami.
           </p>
         </div>
@@ -58,11 +58,11 @@ const Testimonials = memo(() => {
                 ))}
               </div>
 
-              <p className="text-white/80 mb-4 md:mb-6 leading-relaxed italic text-sm md:text-base">"{testimonial.content}"</p>
+              <p className="text-white/90 mb-4 md:mb-6 leading-relaxed italic text-sm md:text-base">„{testimonial.content}“</p>
 
               <div className="border-t border-white/20 pt-3 md:pt-4">
                 <h4 className="text-base md:text-lg font-semibold text-white">{testimonial.name}</h4>
-                <p className="text-xs md:text-sm text-white/70">{testimonial.role}</p>
+                <p className="text-sm text-white/90">{testimonial.role}</p>
               </div>
             </div>
           ))}
@@ -75,7 +75,7 @@ const Testimonials = memo(() => {
               <div className="text-2xl md:text-4xl font-bold mb-1 md:mb-2">
                 <CountUp end={150} suffix="+" />
               </div>
-              <div className="text-white/80 text-xs md:text-base">Spokojených klientů</div>
+              <div className="text-white/90 text-sm md:text-base">Spokojených klientů</div>
             </div>
             <div
               className="animate-fade-in"
@@ -86,7 +86,7 @@ const Testimonials = memo(() => {
               <div className="text-2xl md:text-4xl font-bold mb-1 md:mb-2">
                 <CountUp end={5} suffix="+" duration={2200} />
               </div>
-              <div className="text-white/80 text-xs md:text-base">Let zkušeností</div>
+              <div className="text-white/90 text-sm md:text-base">Let zkušeností</div>
             </div>
             <div
               className="animate-fade-in"
@@ -97,7 +97,7 @@ const Testimonials = memo(() => {
               <div className="text-2xl md:text-4xl font-bold mb-1 md:mb-2">
                 <CountUp end={3} suffix="M+" duration={2400} />
               </div>
-              <div className="text-white/80 text-xs md:text-base">Korun spravovaných</div>
+              <div className="text-white/90 text-sm md:text-base">Korun spravovaných</div>
             </div>
             <div
               className="animate-fade-in"
@@ -108,7 +108,7 @@ const Testimonials = memo(() => {
               <div className="text-2xl md:text-4xl font-bold mb-1 md:mb-2">
                 <CountUp end={99} suffix="%" duration={2600} />
               </div>
-              <div className="text-white/80 text-xs md:text-base">Spokojenost klientů</div>
+              <div className="text-white/90 text-sm md:text-base">Spokojenost klientů</div>
             </div>
           </div>
         </div>

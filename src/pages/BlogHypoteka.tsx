@@ -55,12 +55,7 @@ const BlogHypoteka = () => {
     window.scrollTo(0, 0);
   }, []);
 
-  const goToContact = () => {
-    navigate("/#contact");
-    setTimeout(() => {
-      document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
-    }, 100);
-  };
+  const goToContact = () => navigate("/#contact");
 
   return (
     <>
@@ -94,23 +89,23 @@ const BlogHypoteka = () => {
         <main className="pt-24 pb-16">
           <article className="container mx-auto px-4 max-w-3xl">
             <header className="mb-8 md:mb-12 animate-fade-in">
-              <p className="text-sm text-primary uppercase tracking-wider mb-3">
+              <p className="text-sm text-soft-foreground uppercase tracking-wider mb-3">
                 Blog · Hypotéky · Liberec i ČR
               </p>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground leading-tight mb-4">
                 Jak se připravit na žádost o <span className="text-primary">hypotéku</span> v roce
                 2026
               </h1>
-              <p className="text-base md:text-lg text-white/80 leading-relaxed">
+              <p className="text-base md:text-lg text-soft-foreground leading-relaxed">
                 Kompletní průvodce přípravou na hypotéku v Liberci i po celé ČR – jaké doklady budete
                 potřebovat, jak banka posuzuje vaši bonitu, kolik vlastních zdrojů si připravit a
                 jak vám zkušený finanční poradce ušetří desítky tisíc korun.
               </p>
             </header>
 
-            <div className="space-y-10 text-white/85 leading-relaxed text-base md:text-lg">
+            <div className="space-y-10 text-soft-foreground leading-relaxed text-base md:text-lg">
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 flex items-center gap-3">
+                <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 flex items-center gap-3">
                   <FileText className="w-6 h-6 text-primary" /> 1. Jaké doklady k hypotéce
                   připravit
                 </h2>
@@ -136,7 +131,7 @@ const BlogHypoteka = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 flex items-center gap-3">
+                <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 flex items-center gap-3">
                   <Wallet className="w-6 h-6 text-primary" /> 2. Bonita – jak ji banka počítá
                 </h2>
                 <p>
@@ -162,19 +157,19 @@ const BlogHypoteka = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 flex items-center gap-3">
+                <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 flex items-center gap-3">
                   <Home className="w-6 h-6 text-primary" /> 3. Kolik vlastních zdrojů potřebujete
                 </h2>
                 <p>
                   V roce 2026 banky standardně financují <strong>80–90 % hodnoty nemovitosti</strong>{" "}
                   (LTV 80 % nebo 90 % pro klienty do 36 let). Zbytek je nutné doložit z vlastních
                   zdrojů. U bytu v Liberci za 4 mil. Kč to znamená 400–800 tis. Kč vlastních peněz
-                  plus rezerva na poplatky, daň z nabytí převodů, odhad a zařízení.
+                  plus rezerva na poplatky, odhad a zařízení.
                 </p>
               </section>
 
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-white mb-4 flex items-center gap-3">
+                <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4 flex items-center gap-3">
                   <ShieldCheck className="w-6 h-6 text-primary" /> 4. Refinancování a fixace
                 </h2>
                 <p>
@@ -186,7 +181,7 @@ const BlogHypoteka = () => {
               </section>
 
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
+                <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">
                   5. Role finančního poradce v Liberci a po celé ČR
                 </h2>
                 <p>
@@ -201,11 +196,11 @@ const BlogHypoteka = () => {
                 <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">
                   Chcete projít vaši situaci osobně?
                 </h2>
-                <p className="text-white/80 mb-6">
+                <p className="text-white/90 mb-6">
                   Nezávazná konzultace zdarma v Liberci nebo online po celé ČR. Spočítáme, na jakou hypotéku
-                  dosáhnete, a vyberete nemovitost s jistotou financování.
+                  dosáhnete, a vy pak vyberete nemovitost s jistotou financování.
                 </p>
-                <Button variant="cta" size="lg" onClick={goToContact}>
+                <Button variant="onCard" size="lg" onClick={goToContact}>
                   Domluvit konzultaci
                 </Button>
               </section>

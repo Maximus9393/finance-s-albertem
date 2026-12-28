@@ -260,7 +260,7 @@ export const financniPoradceLiberec: ServiceLandingContent = {
     {
       heading: "Jak vypadá spolupráce",
       paragraphs: [
-        "Začínáme analýzou: co máte, co platíte a kam chcete dojít. Až potom navrhuju konkrétní kroky – v pořadí podle toho, co vám přinese největší efekt.",
+        "Začínáme analýzou: co máte, co platíte a kam chcete dojít. Až potom navrhuji konkrétní kroky – v pořadí podle toho, co vám přinese největší efekt.",
       ],
       bullets: [
         "Nezávazná úvodní konzultace osobně v Liberci nebo online po celé ČR",

@@ -16,7 +16,7 @@ const contactSchema = z.object({
   phone: z.string().trim().max(20, 'Telefon musí být kratší než 20 znaků').optional().or(z.literal('')),
   service: z.string().max(50, 'Služba musí být kratší než 50 znaků').optional().or(z.literal('')),
   message: z.string().trim().max(1000, 'Zpráva musí být kratší než 1000 znaků').optional().or(z.literal('')),
-  referralSource: z.string().min(1, 'Prosím vyberte, jak jste se o nás dozvěděli').max(50, 'Volba musí být kratší než 50 znaků'),
+  referralSource: z.string().min(1, 'Prosím vyberte, jak jste se o mně dozvěděli').max(50, 'Volba musí být kratší než 50 znaků'),
   gdprConsent: z.boolean().refine(val => val === true, 'Souhlas je povinný')
 });
 const Contact = () => {
@@ -79,7 +79,7 @@ const Contact = () => {
 
       toast({
         title: "Formulář odeslán",
-        description: "Děkujeme za vaši zprávu. Ozveme se vám co nejdříve."
+        description: "Děkuji za vaši zprávu. Ozvu se vám co nejdříve."
       });
 
       // Reset form
@@ -115,8 +115,8 @@ const Contact = () => {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4 md:mb-6">
             Kontaktujte <span className="text-primary">Alberta</span>
           </h2>
-          <p className="text-base md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed px-2">
-            Rád si s vámi promluvím o vašich finančních cílech osobně v Liberci nebo online kdekoli v ČR. Najdeme nejlepší řešení pro vaši situaci.
+          <p className="text-base md:text-xl text-soft-foreground max-w-3xl mx-auto leading-relaxed px-2">
+            Rád si s vámi promluvím o vašich finančních cílech osobně v Liberci nebo online kdekoli v ČR. Najdeme řešení, které sedne vaší situaci.
           </p>
         </div>
 
@@ -170,6 +170,8 @@ const Contact = () => {
                       <SelectItem value="pojisteni">Pojištění</SelectItem>
                       <SelectItem value="investice">Investice</SelectItem>
                       <SelectItem value="hypoteky">Hypotéky</SelectItem>
+                      <SelectItem value="uvery">Úvěry</SelectItem>
+                      <SelectItem value="reality">Reality</SelectItem>
                       <SelectItem value="planovani">Finanční plánování</SelectItem>
                       <SelectItem value="ostatni">Ostatní</SelectItem>
                     </SelectContent>
@@ -201,7 +203,7 @@ const Contact = () => {
                 <label className="block text-sm font-medium text-card-foreground mb-2">
                   Zpráva
                 </label>
-                <Textarea value={formData.message} onChange={e => handleInputChange('message', e.target.value)} placeholder="Popište nám svou situaci a požadavky..." rows={4} />
+                <Textarea value={formData.message} onChange={e => handleInputChange('message', e.target.value)} placeholder="Popište mi svou situaci a požadavky..." rows={4} />
               </div>
 
               <div className="flex items-start space-x-3 p-4 rounded-lg border border-primary/20 bg-background/95 shadow-soft">
@@ -211,11 +213,11 @@ const Contact = () => {
               }))} className="mt-1 border-2 border-foreground data-[state=checked]:bg-primary data-[state=checked]:border-primary" />
                 <label htmlFor="gdpr" className="text-sm text-foreground leading-relaxed cursor-pointer">
                   Souhlasím se zpracováním osobních údajů za účelem kontaktování a poskytnutí nabídky služeb. 
-                  Více informací v našich <a href="https://www.4fin.cz/ochrana-osobnich-udaju" target="_blank" rel="noopener noreferrer" className="text-primary font-medium cursor-pointer hover:underline hover:text-primary-hover">zásadách ochrany osobních údajů</a>.
+                  Více informací v <a href="https://www.4fin.cz/ochrana-osobnich-udaju" target="_blank" rel="noopener noreferrer" className="text-primary font-medium cursor-pointer hover:underline hover:text-primary-hover">zásadách ochrany osobních údajů</a>.
                 </label>
               </div>
 
-              <Button type="submit" variant="hero" size="lg" className="w-full shadow-[0_4px_20px_-2px_rgba(0,0,0,0.3),2px_0_12px_-2px_rgba(0,0,0,0.4)] border-2 border-primary/30 hover:shadow-[0_6px_25px_-2px_rgba(0,0,0,0.4),4px_0_16px_-2px_rgba(0,0,0,0.5)] hover:scale-105 hover:border-primary/50" disabled={isSubmitting}>
+              <Button type="submit" variant="onCard" size="lg" className="w-full text-base" disabled={isSubmitting}>
                 {isSubmitting ? "Odesílám..." : "Odeslat poptávku"}
               </Button>
             </form>
@@ -244,7 +246,7 @@ const Contact = () => {
                   <div>
                     <h4 className="font-semibold text-card-foreground mb-0.5 md:mb-1 text-sm md:text-base">E-mail</h4>
                     <p className="text-card-foreground/80 text-sm md:text-base break-all">albert.gurdzjan@4fin.cz</p>
-                    <p className="text-xs md:text-sm text-card-foreground/60">Odpovídám do 24 hodin</p>
+                    <p className="text-sm text-card-foreground/90">Odpovídám do 24 hodin</p>
                   </div>
                 </a>
 
@@ -263,7 +265,7 @@ const Contact = () => {
 
             <div className="bg-gradient-primary rounded-xl md:rounded-2xl p-5 md:p-8 text-white">
               <h3 className="text-lg md:text-2xl font-bold mb-3 md:mb-4">Ozvěte se pro nezávaznou konzultaci!</h3>
-              <p className="text-white/90 mb-4 md:mb-6 text-sm md:text-base">Využijte mojí nabídku bezplatné konzultace a zjistěte, jak Vám mohu pomoci s vašimi financemi.</p>
+              <p className="text-white/90 mb-4 md:mb-6 text-sm md:text-base">Využijte mou nabídku bezplatné konzultace a zjistěte, jak vám mohu pomoci s vašimi financemi.</p>
               <div className="flex items-center space-x-2 text-white/80 text-sm md:text-base">
                 <div className="w-1.5 h-1.5 md:w-2 md:h-2 bg-white/60 rounded-full"></div>
                 <span>Bez závazků</span>

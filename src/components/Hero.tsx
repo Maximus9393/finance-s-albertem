@@ -60,12 +60,12 @@ const Hero = memo(() => {
           <div className="space-y-5 md:space-y-8 animate-fade-in order-2 lg:order-1 will-change-transform">
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight text-center lg:text-left">
               Vaše finance <span className="text-primary">s Albertem</span>
-              <span className="block text-xl sm:text-2xl md:text-3xl lg:text-4xl text-muted-foreground font-semibold mt-2">
+              <span className="block text-xl sm:text-2xl md:text-3xl lg:text-4xl text-soft-foreground font-semibold mt-2">
                 Profesionální finanční poradenství v Liberci i po celé ČR
               </span>
             </h1>
             
-            <p className="text-base md:text-xl text-muted-foreground leading-relaxed text-center lg:text-left">
+            <p className="text-base md:text-xl text-soft-foreground leading-relaxed text-center lg:text-left">
               Albert Gurdžjan - váš osobní finanční poradce. Komplexní analýza a optimalizace rodinných financí pod záštitou společnosti 4fin Better Together a.s.
             </p>
 
@@ -85,19 +85,19 @@ const Hero = memo(() => {
                 <div className="text-2xl md:text-3xl font-bold text-primary">
                   <CountUp end={150} suffix="+" />
                 </div>
-                <div className="text-xs md:text-sm text-muted-foreground">Spokojených klientů</div>
+                <div className="text-sm text-soft-foreground">Spokojených klientů</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-primary">
                   <CountUp end={5} suffix="+" />
                 </div>
-                <div className="text-xs md:text-sm text-muted-foreground">Let zkušeností</div>
+                <div className="text-sm text-soft-foreground">Let zkušeností</div>
               </div>
               <div className="text-center">
                 <div className="text-2xl md:text-3xl font-bold text-primary">
                   <CountUp end={3} suffix="M+" />
                 </div>
-                <div className="text-xs md:text-sm text-muted-foreground">korun ve správě</div>
+                <div className="text-sm text-soft-foreground">korun ve správě</div>
               </div>
             </div>
           </div>
@@ -144,7 +144,7 @@ const Hero = memo(() => {
                   <div className="bg-gradient-primary rounded-2xl shadow-elegant w-full h-full flex items-center justify-center p-4 md:p-8">
                     <blockquote className="text-white text-center">
                       <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-medium italic leading-relaxed">
-                        „{randomQuote}"
+                        „{randomQuote}“
                       </p>
                       <footer className="mt-3 md:mt-6 text-sm md:text-lg opacity-90">— Albert Gurdžjan</footer>
                     </blockquote>

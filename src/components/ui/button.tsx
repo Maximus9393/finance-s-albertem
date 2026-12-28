@@ -19,6 +19,7 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         hero: "bg-gradient-primary text-white shadow-elegant hover:shadow-soft transform hover:scale-105 transition-all duration-300 font-semibold",
+        onCard: "bg-white text-primary hover:bg-white/90 shadow-elegant transition-all duration-300 font-semibold",
         cta: "bg-primary text-primary-foreground hover:bg-primary-hover shadow-elegant transition-all duration-300 font-semibold",
       },
       size: {

@@ -12,7 +12,7 @@ const Cooperation = () => {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-3 md:mb-4">
             Spolupráce – <span className="text-primary">finanční poradce</span> nebo leadař
           </h2>
-          <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto px-2">Zajímá vás podnikání v oblasti finančního poradenství? Nebo chcete jen doporučovat klienty jako leadař? Ozvěte se a probereme, jak můžeme spolupracovat.</p>
+          <p className="text-base md:text-lg text-soft-foreground max-w-3xl mx-auto px-2">Zajímá vás podnikání v oblasti finančního poradenství? Nebo chcete jen doporučovat klienty jako leadař? Ozvěte se a probereme, jak můžeme spolupracovat.</p>
         </header>
 
         <div className="grid md:grid-cols-2 gap-4 md:gap-8">
@@ -65,7 +65,7 @@ const Cooperation = () => {
           <Button variant="outline" size="lg" onClick={() => scrollTo("contact")} className="w-full sm:w-auto">Chci si nejdřív popovídat</Button>
         </div>
 
-        <aside className="mt-8 md:mt-12 max-w-4xl mx-auto bg-primary/5 border border-primary/10 rounded-xl p-4 md:p-6 text-xs md:text-sm text-muted-foreground">
+        <aside className="mt-8 md:mt-12 max-w-4xl mx-auto bg-primary/5 border border-primary/10 rounded-xl p-4 md:p-6 text-sm text-soft-foreground">
           <p>
             Hledáme lidi se zájmem o férové poradenství a dlouhodobé vztahy s klienty. Zkušenosti jsou výhodou, ale nejsou podmínkou – důležitá je chuť učit se a komunikovat.
           </p>

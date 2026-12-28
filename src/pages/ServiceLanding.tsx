@@ -29,13 +29,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
     window.scrollTo(0, 0);
   }, [content.slug]);
 
-  const goToContact = () => {
-    navigate("/#contact");
-    setTimeout(() => {
-      const el = document.getElementById("contact");
-      if (el) window.scrollTo({ top: el.offsetTop - 80, behavior: "smooth" });
-    }, 120);
-  };
+  const goToContact = () => navigate("/#contact");
 
   const url = `${BASE}${content.slug}`;
 
@@ -53,9 +47,9 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
       email: "albert.gurdzjan@4fin.cz",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Jablonecká 416",
+        streetAddress: "Chrastavská 231/32A",
         addressLocality: "Liberec",
-        postalCode: "460 05",
+        postalCode: "460 01",
         addressCountry: "CZ",
       },
     },
@@ -111,7 +105,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
 
         <main className="pt-24">
           <nav aria-label="Navigace" className="container mx-auto px-4 mb-6">
-            <ol className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
+            <ol className="flex flex-wrap items-center gap-2 text-sm text-soft-foreground">
               <li>
                 <Link to="/" className="hover:text-primary transition-colors">
                   Domů
@@ -127,7 +121,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground leading-tight mb-4 md:mb-6">
                 {content.h1} <span className="text-primary">{content.h1Highlight}</span>
               </h1>
-              <p className="text-base md:text-xl text-muted-foreground leading-relaxed mb-6 md:mb-8">
+              <p className="text-base md:text-xl text-soft-foreground leading-relaxed mb-6 md:mb-8">
                 {content.intro}
               </p>
               <div className="flex flex-col sm:flex-row gap-3 md:gap-4">
@@ -149,14 +143,14 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
                 <article key={s.heading}>
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">{s.heading}</h2>
                   {s.paragraphs.map((p) => (
-                    <p key={p} className="text-base md:text-lg text-muted-foreground leading-relaxed mb-4">
+                    <p key={p} className="text-base md:text-lg text-soft-foreground leading-relaxed mb-4">
                       {p}
                     </p>
                   ))}
                   {s.bullets && (
                     <ul className="space-y-3 mt-4">
                       {s.bullets.map((b) => (
-                        <li key={b} className="flex items-start gap-3 text-base md:text-lg text-muted-foreground">
+                        <li key={b} className="flex items-start gap-3 text-base md:text-lg text-soft-foreground">
                           <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-1" />
                           <span>{b}</span>
                         </li>
@@ -175,7 +169,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
                 {content.faq.map((f) => (
                   <div key={f.q} className="bg-card border border-border/50 rounded-2xl p-5 md:p-6 shadow-card">
                     <h3 className="text-lg md:text-xl font-semibold text-card-foreground mb-2">{f.q}</h3>
-                    <p className="text-base text-muted-foreground leading-relaxed">{f.a}</p>
+                    <p className="text-base text-card-foreground/90 leading-relaxed">{f.a}</p>
                   </div>
                 ))}
               </div>
@@ -190,7 +184,7 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
                   <li key={r.to}>
                     <Link
                       to={r.to}
-                      className="inline-block px-4 py-2 rounded-full border border-border/60 text-sm md:text-base text-foreground hover:text-primary hover:border-primary transition-colors"
+                      className="inline-block px-4 py-2 rounded-full border border-foreground/40 text-sm md:text-base text-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-colors"
                     >
                       {r.label}
                     </Link>
@@ -201,11 +195,11 @@ const ServiceLanding = ({ content }: { content: ServiceLandingContent }) => {
                 <h2 className="text-xl md:text-2xl font-bold text-card-foreground mb-3">
                   Domluvme si schůzku v Liberci nebo online
                 </h2>
-                <p className="text-base text-muted-foreground mb-5">
+                <p className="text-base text-card-foreground/90 mb-5">
                   První konzultace je nezávazná a zdarma – osobně v Liberci nebo online kdekoli v ČR.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <Button variant="cta" size="lg" onClick={goToContact} className="w-full sm:w-auto">
+                  <Button variant="onCard" size="lg" onClick={goToContact} className="w-full sm:w-auto">
                     Napsat zprávu
                   </Button>
                   <Button variant="outline" size="lg" asChild className="w-full sm:w-auto">

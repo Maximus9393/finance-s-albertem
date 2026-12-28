@@ -10,7 +10,7 @@ const About = memo(() => {
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-4 md:mb-6">
             Proč si vybrat <span className="text-primary">Alberta Gurdžjana</span>
           </h2>
-          <p className="text-base md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed px-2">
+          <p className="text-base md:text-xl text-soft-foreground max-w-3xl mx-auto leading-relaxed px-2">
             Jako poradce společnosti 4fin Better Together a.s. nabízím transparentní, srozumitelné a profesionální poradenství. Specializuji se nejen na rodinné finance včetně komplexní analýzy, ale i na firemní klientelu, pojištění firem, flotily a provozní úvěry.
           </p>
         </div>
@@ -21,7 +21,7 @@ const About = memo(() => {
               <Users className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             </div>
             <h3 className="text-base md:text-xl font-semibold mb-2 md:mb-4 text-foreground">Lidský přístup</h3>
-            <p className="text-muted-foreground text-xs md:text-base">
+            <p className="text-soft-foreground text-sm md:text-base">
               Každý klient je pro mě jedinečný. Věnuji čas porozumění vašim potřebám.
             </p>
           </div>
@@ -31,7 +31,7 @@ const About = memo(() => {
               <Shield className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             </div>
             <h3 className="text-base md:text-xl font-semibold mb-2 md:mb-4 text-foreground">Důvěryhodnost</h3>
-            <p className="text-muted-foreground text-xs md:text-base">Na první místo stavím důvěru mezi Vámi a mnou.</p>
+            <p className="text-soft-foreground text-sm md:text-base">Na první místo stavím důvěru mezi vámi a mnou.</p>
           </div>
 
           <div className="text-center group hover:transform hover:scale-105 transition-all duration-300 p-3 md:p-0 will-change-transform">
@@ -39,7 +39,7 @@ const About = memo(() => {
               <TrendingUp className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             </div>
             <h3 className="text-base md:text-xl font-semibold mb-2 md:mb-4 text-foreground">Růst a výsledky</h3>
-            <p className="text-muted-foreground text-xs md:text-base">
+            <p className="text-soft-foreground text-sm md:text-base">
               Pomáhám vám dosáhnout finančních cílů a budovat stabilní budoucnost.
             </p>
           </div>
@@ -49,7 +49,7 @@ const About = memo(() => {
               <CheckCircle className="w-6 h-6 md:w-8 md:h-8 text-primary" />
             </div>
             <h3 className="text-base md:text-xl font-semibold mb-2 md:mb-4 text-foreground">Komplexní řešení</h3>
-            <p className="text-muted-foreground text-xs md:text-base">Od analýzy po nastavení produktu a následný pravidelný servis.</p>
+            <p className="text-soft-foreground text-sm md:text-base">Od analýzy po nastavení produktu a následný pravidelný servis.</p>
           </div>
         </div>
 
@@ -62,7 +62,7 @@ const About = memo(() => {
                   <AccordionTrigger className="text-sm md:text-base">
                     1. Představení konzultanta a společnosti 4fin
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
+                  <AccordionContent className="text-sm">
                     Než začnu analyzovat vaše finance, vysvětlím vám způsob mojí práce a hodnoty, které pro vztah s klientem uznávám. Jedině po vzájemné důvěře můžu řešit finanční otázky.
                   </AccordionContent>
                 </AccordionItem>
@@ -70,15 +70,15 @@ const About = memo(() => {
                   <AccordionTrigger className="text-sm md:text-base">
                     2. Podrobná finanční analýza
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
-                    Zanalyžuju pro vás a připravím profesionální finanční analýzu, abych zoptimalizoval a nastavil vaše finance podle vašich potřeb.
+                  <AccordionContent className="text-sm">
+                    Připravím pro vás profesionální finanční analýzu, abych mohl optimalizovat a nastavit vaše finance podle vašich potřeb.
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-3">
                   <AccordionTrigger className="text-sm md:text-base">
                     3. Navržení a vysvětlení řešení
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
+                  <AccordionContent className="text-sm">
                     Na základě analýzy potřeb vám vypracuji, představím a vysvětlím komplexní optimalizaci vašich financí.
                   </AccordionContent>
                 </AccordionItem>
@@ -86,7 +86,7 @@ const About = memo(() => {
                   <AccordionTrigger className="text-sm md:text-base">
                     4. Administrace smluv spojená s finančními produkty
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
+                  <AccordionContent className="text-sm">
                     Zajistím vám kompletní administrativu vašich finančních produktů.
                   </AccordionContent>
                 </AccordionItem>
@@ -94,7 +94,7 @@ const About = memo(() => {
                   <AccordionTrigger className="text-sm md:text-base">
                     5. Uspořádání a archivace veškerých dokumentů
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
+                  <AccordionContent className="text-sm">
                     Uspořádám vám všechny smlouvy a související dokumenty do přehledného šanonu, abyste je vždy měli po ruce.
                   </AccordionContent>
                 </AccordionItem>
@@ -102,7 +102,7 @@ const About = memo(() => {
                   <AccordionTrigger className="text-sm md:text-base">
                     6. Nepřetržitá následná péče
                   </AccordionTrigger>
-                  <AccordionContent className="text-xs md:text-sm">
+                  <AccordionContent className="text-sm">
                     Postarám se o vás a neustále budu monitorovat růst vašeho majetku podle stanovených cílů a přání. Servisní schůzku doporučuji vždy po 12 měsících.
                   </AccordionContent>
                 </AccordionItem>
